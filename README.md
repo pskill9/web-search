@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that enables free web searching using Google search results, with no API keys required.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/pskill9-web-search).
+
 ## Features
 
 - Search the web using Google search results
